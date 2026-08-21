@@ -1,4 +1,4 @@
-# VGA Controller (Verilog)
+# VGA Controller Using Verilog
 
 ## Overview
 
