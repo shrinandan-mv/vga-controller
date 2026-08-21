@@ -14,8 +14,8 @@ A VGA sync signal generator implemented in Verilog, driving an HDMI output throu
 ## Repository Structure
 
 ```
-rtl/            # Synthesizable design modules
-tb/             # Testbenches for simulation
+src/            # Synthesizable design modules
+sim/             # Testbenches for simulation
 constraints/    # Pin and timing constraints (.xdc)
 ```
 
