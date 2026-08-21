@@ -15,15 +15,13 @@ A VGA sync signal generator implemented in Verilog, driving an HDMI output throu
 
 ```
 src/            # Synthesizable design modules
-sim/             # Testbenches for simulation
+sim/            # Testbenches for simulation
 constraints/    # Pin and timing constraints (.xdc)
 ```
 
 ## Hardware / Tools
 
-- Target: Xilinx FPGA (Vivado project)
+- Developed and tested on a Xilinx Spartan-7 based board
 - External IP used: Clocking Wizard (`clk_wiz_0`), HDMI Transmitter (`hdmi_tx_0`) — not included in this repo, generated via Vivado IP catalog
 
 ## Demo
-
-*(Add a photo or video of the output display here)*
