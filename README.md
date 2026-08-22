@@ -25,3 +25,5 @@ constraints/    # Pin and timing constraints (.xdc)
 - External IP used: Clocking Wizard (`clk_wiz_0`), HDMI Transmitter (`hdmi_tx_0`) — not included in this repo, generated via Vivado IP catalog
 
 ## Demo
+
+![Demo](demo/vga-demo.gif)
